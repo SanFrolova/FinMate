@@ -3,4 +3,4 @@
 Локальный AI-агент для предпринимателей и микробизнеса с защитой данных (Zero-PII / PII-маскирование), Human-in-the-Loop подтверждением платежей и прозрачной трассировкой решений.
 
 ## Презентация проекта
-* [Открыть презентацию проекта (PDF)](https://github.com/SanFrolova/FinMate/blob/main/presentation.pdf)
+* [Открыть презентацию проекта (PDF)](https://github.com/SanFrolova/FinMate/blob/main/Frolova.pdf)
